@@ -29,7 +29,7 @@ J_0=\frac{t\Phi+(I-\Phi)}{ND},\qquad
 J_1=\frac{u\Phi+(N-1)(I-\Phi)}{ND}.
 ```
 
-Let $`p=\operatorname{Tr}J_0=(t+K)/(ND)`$ be the selected-flag probability, and let $`a=t/(ND)`$ and $`b=u/(ND)`$ be the two unnormalized Bell weights. In particular, $`a+b=1/D`$. All these quantities describe the same complete channel.
+Let $`p=\mathrm{Tr}J_0=(t+K)/(ND)`$ be the selected-flag probability, and let $`a=t/(ND)`$ and $`b=u/(ND)`$ be the two unnormalized Bell weights. In particular, $`a+b=1/D`$. All these quantities describe the same complete channel.
 
 It suffices to derive the exact extension condition when $`N>K^2`$ and $`v>v_\infty`$. If $`N\le K^2`$, the noisy channel is a mixture of the antidegradable ideal channel at the same $`N`$ and the channel at $`v=0`$, which has an input-independent output. In that range $`\sqrt t\le \sqrt N\le K`$. If $`v\le v_\infty`$, the [limiting extension and affine identity](unobserved_dephasing.md#5-every-finite-number-of-orders-below-the-same-visibility) guarantee antidegradability, and $`v(N-1)\le Du`$ gives $`\sqrt t\le 1+\sqrt{Du}`$. Thus the new inequality holds throughout both previously covered regions.
 
@@ -72,7 +72,7 @@ Its Bell weights, in receiver order, are $`(G(r),r)`$. Twirling preserves both w
 
 ## Allocate the two flags
 
-Let $`y=\operatorname{Tr}\Omega_{01}=\operatorname{Tr}\Omega_{10}`$. The traces of $`\Omega_{00}`$ and $`\Omega_{11}`$ are $`p-y`$ and $`1-p-y`$ respectively, so $`0\le y\le p`$ in the remaining parameter region. In the equal-selected sector $`00`$, exchange symmetry and the norm of $`P_1+P_2`$ bound each receiver's normalized Bell weight by $`s=(1+1/d)/2`$. In sector $`01`$, the unnormalized Bell weight at receiver 2 is at most $`b`$, since the rest of its flag-$`1`$ Bell weight comes from the positive block $`\Omega_{11}`$. Consequently
+Let $`y=\mathrm{Tr}\Omega_{01}=\mathrm{Tr}\Omega_{10}`$. The traces of $`\Omega_{00}`$ and $`\Omega_{11}`$ are $`p-y`$ and $`1-p-y`$ respectively, so $`0\le y\le p`$ in the remaining parameter region. In the equal-selected sector $`00`$, exchange symmetry and the norm of $`P_1+P_2`$ bound each receiver's normalized Bell weight by $`s=(1+1/d)/2`$. In sector $`01`$, the unnormalized Bell weight at receiver 2 is at most $`b`$, since the rest of its flag-$`1`$ Bell weight comes from the positive block $`\Omega_{11}`$. Consequently
 
 ```math
 a\le s(p-y)+yF(b/y),
@@ -80,7 +80,7 @@ a\le s(p-y)+yF(b/y),
 
 where the cross-sector contribution is zero at $`y=0`$.
 
-The right-hand side is largest at $`y=p`$. To see this, take $`0<y_1\le y_2\le p`$ and apply concavity at $`b/y_2=(y_1/y_2)(b/y_1)+(1-y_1/y_2)0`$. It gives
+The right-hand side is largest at $`y=p`$. To see this, take $`0\lt y_1\le y_2\le p`$ and apply concavity at $`b/y_2=(y_1/y_2)(b/y_1)+(1-y_1/y_2)0`$. It gives
 
 ```math
 y_2\bigl(F(b/y_2)-s\bigr)
