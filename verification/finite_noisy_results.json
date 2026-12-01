@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "tolerance": 2e-11,
+  "numpy_version": "2.3.5",
+  "script_sha256": "ff2e5b96feea74a47cf26cb3d9bbb1e46e02b1192e9fe85ff5f876cf638a331a",
+  "exact_rational_checks": [
+    {
+      "dimension": 2,
+      "orders": 18,
+      "exact_boundary": "416/425"
+    },
+    {
+      "dimension": 2,
+      "orders": 26,
+      "exact_boundary": "24/25"
+    },
+    {
+      "dimension": 3,
+      "orders": 122,
+      "exact_boundary": "120/121"
+    },
+    {
+      "dimension": 4,
+      "orders": 362,
+      "exact_boundary": "360/361"
+    }
+  ],
+  "qubit_order_count_checks": [
+    {
+      "visibility": "1",
+      "first_order_count": 10
+    },
+    {
+      "visibility": "9/10",
+      "first_order_count": 88
+    },
+    {
+      "visibility": "81/100",
+      "first_order_count": 11263
+    }
+  ],
+  "matrix_checks": [
+    {
+      "dimension": 2,
+      "orders": 10,
+      "boundary": 0.9992777371075298,
+      "visibility_perturbation": 7.222628924702379e-05,
+      "primal_below": {
+        "maximum_error": 4.440892098500626e-16,
+        "min_sector_eigenvalue": 0.0
+      },
+      "primal_at_boundary": {
+        "maximum_error": 4.440892098500626e-16,
+        "min_sector_eigenvalue": -1.9526672850966854e-18
+      },
+      "dual_gap_at_boundary": -2.1371793224034263e-15,
+      "dual_gap_above": 0.0003184528181239821
+    },
+    {
+      "dimension": 2,
+      "orders": 18,
+      "boundary": 0.9788235294117648,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 4.440892098500626e-16,
+        "min_sector_eigenvalue": 0.0
+      },
+      "primal_at_boundary": {
+        "maximum_error": 4.440892098500626e-16,
+        "min_sector_eigenvalue": -1.751388939457086e-17
+      },
+      "dual_gap_at_boundary": -2.220446049250313e-16,
+      "dual_gap_above": 6.820633416385058e-05
+    },
+    {
+      "dimension": 2,
+      "orders": 9000,
+      "boundary": 0.8111715961377982,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 2.3551386880256624e-16,
+        "min_sector_eigenvalue": 0.0
+      },
+      "primal_at_boundary": {
+        "maximum_error": 1.5700924586837752e-16,
+        "min_sector_eigenvalue": -4.08998394715287e-17
+      },
+      "dual_gap_at_boundary": 0.0,
+      "dual_gap_above": 1.49466304052992e-06
+    },
+    {
+      "dimension": 3,
+      "orders": 65,
+      "boundary": 0.9999932765536531,
+      "visibility_perturbation": 6.72344634689015e-07,
+      "primal_below": {
+        "maximum_error": 2.220446049250313e-16,
+        "min_sector_eigenvalue": -2.1451345821191827e-17
+      },
+      "primal_at_boundary": {
+        "maximum_error": 4.440892098500626e-16,
+        "min_sector_eigenvalue": -2.707680551741531e-16
+      },
+      "dual_gap_at_boundary": 4.9682480351975755e-15,
+      "dual_gap_above": 9.722782641025107e-06
+    },
+    {
+      "dimension": 3,
+      "orders": 128,
+      "boundary": 0.9906942672692614,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 2.220446049250313e-16,
+        "min_sector_eigenvalue": -1.8029668638547332e-17
+      },
+      "primal_at_boundary": {
+        "maximum_error": 1.6653345369377348e-16,
+        "min_sector_eigenvalue": -1.85366337989629e-17
+      },
+      "dual_gap_at_boundary": 6.938893903907228e-17,
+      "dual_gap_above": 2.8943522083074713e-05
+    },
+    {
+      "dimension": 3,
+      "orders": 64000,
+      "boundary": 0.9059182299648428,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 2.220446049250313e-16,
+        "min_sector_eigenvalue": -1.7722587336782045e-17
+      },
+      "primal_at_boundary": {
+        "maximum_error": 9.614813431917819e-17,
+        "min_sector_eigenvalue": -2.5250577367541513e-17
+      },
+      "dual_gap_at_boundary": 0.0,
+      "dual_gap_above": 4.778826014767423e-07
+    },
+    {
+      "dimension": 4,
+      "orders": 226,
+      "boundary": 0.999999692084619,
+      "visibility_perturbation": 3.079153809704138e-08,
+      "primal_below": {
+        "maximum_error": 2.6985964133627383e-17,
+        "min_sector_eigenvalue": -2.7207469918402426e-18
+      },
+      "primal_at_boundary": {
+        "maximum_error": 2.943923360032078e-17,
+        "min_sector_eigenvalue": -2.058341890103056e-18
+      },
+      "dual_gap_at_boundary": -7.258083023486961e-15,
+      "dual_gap_above": 8.862145287613643e-07
+    },
+    {
+      "dimension": 4,
+      "orders": 450,
+      "boundary": 0.9947227037689942,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 9.179293821800323e-18,
+        "min_sector_eigenvalue": -2.4702658955453077e-18
+      },
+      "primal_at_boundary": {
+        "maximum_error": 1.1102230246251565e-16,
+        "min_sector_eigenvalue": -4.936498996178635e-18
+      },
+      "dual_gap_at_boundary": -6.938893903907228e-18,
+      "dual_gap_above": 1.5857631775181846e-05
+    },
+    {
+      "dimension": 4,
+      "orders": 225000,
+      "boundary": 0.9447334626954494,
+      "visibility_perturbation": 0.0001,
+      "primal_below": {
+        "maximum_error": 5.551115123125783e-17,
+        "min_sector_eigenvalue": -7.307856910469679e-18
+      },
+      "primal_at_boundary": {
+        "maximum_error": 1.7519848312320392e-17,
+        "min_sector_eigenvalue": -4.485144474813225e-18
+      },
+      "dual_gap_at_boundary": -2.0816681711721685e-17,
+      "dual_gap_above": 2.4070472450649083e-07
+    }
+  ]
+}

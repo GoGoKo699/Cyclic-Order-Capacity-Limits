@@ -12,6 +12,8 @@ v\leq\frac{d^2}{d^2+1}.
 \quad}
 ```
 
+For the exact visibility threshold at each finite order count, see the [finite-order boundary](finite_noisy_boundary.md).
+
 Here $`\mathcal N_{\infty,v}`$ is the limit of the uniformly controlled channels after their exact compression to two output flags. Every finite-order channel is antidegradable throughout this range of $`v`$. For qubits at $`v=4/5`$, the successful branch approaches the identity with probability approaching $`1/5`$, while the complete channel has zero unassisted quantum and standard private classical capacities at every finite $`N`$.
 
 ## 1. Physical channel and noise placement
@@ -270,7 +272,7 @@ The channel $`\mathcal T_0`$ is entanglement breaking and has a two-receiver ext
 \qquad\text{(20)}
 ```
 
-The exact finite-$`N`$ boundary at general $`v`$ is not needed for (20). Above (15), the limiting channel is non-antidegradable. Since symmetric-extension feasibility is closed in this fixed finite-dimensional space, (10) also implies that sufficiently large finite $`N`$ are then non-antidegradable. This is only a statement about antidegradability, not a positive-capacity conclusion.
+Above (15), the limiting channel is non-antidegradable. Closedness of symmetric-extension feasibility and convergence in (10) imply the same for sufficiently large finite $`N`$. The [finite-order theorem](finite_noisy_boundary.md#visibility-and-paid-order-counts) quantifies the precise count and its divergence as visibility approaches (15).
 
 ## 6. Arbitrary controllers, ancillas, and correlated preparations
 
@@ -325,7 +327,7 @@ More generally, consider $`m`$ distinct devices with independent physical channe
 
 Each controller state in (24) is normalized and positive. Therefore (24) is obtained by applying $`\mathcal N_{N,v}^{\otimes m}`$ to the targets, reading its classical flag string, and preparing the corresponding joint state of all controllers and $`A`$. This is one receiver postprocessing map. Equality holds also with an untouched target reference, so it covers entangled payloads.
 
-Consequently, in the range (20), every such block channel is antidegradable. Tensor products preserve the two-receiver extension, and receiver postprocessing preserves it by applying the same postprocessing separately at each receiver.
+Consequently, whenever the finite uniform-controller channel is antidegradable, every such block channel is antidegradable. Tensor products preserve the two-receiver extension, and receiver postprocessing preserves it by applying the same postprocessing separately at each receiver.
 
 The correlation statement concerns preparations. It does not assume correlated dephasing environments, controller adaptation between uses, or operations that correlate the controllers with the encoded payload before traversal. Product physical noise and fresh independent depolarizing-channel environments are part of (24). A controller or ancilla used to encode the message, preshared entanglement used for communication, and sender-receiver feedback define different communication resources. For $`N=1`$, the same conclusion holds trivially because the target is completely depolarized and the independent controller state carries no input information.
 

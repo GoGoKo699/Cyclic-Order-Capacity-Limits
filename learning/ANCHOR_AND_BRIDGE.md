@@ -113,7 +113,19 @@ After exact flag compression, the output dimension is fixed. The limiting channe
 v\le\frac{d^2}{d^2+1}.
 ```
 
-Every finite channel is a convex mixture of this limit and a completely depolarizing channel with a fixed flag. Consequently the same range of $`v`$ guarantees antidegradability at every finite $`N`$. The proof does not exchange a capacity limit with an infinite physical device, and it does not claim the complete finite-$`N`$ noisy boundary.
+Every finite channel is a convex mixture of this limit and a completely depolarizing channel with a fixed flag. Hence the same range of $`v`$ guarantees antidegradability at every finite $`N`$.
+
+### Allocate the Bell weights at a finite order count
+
+At finite $`N`$, the selected Choi block is mixed and the unselected block can itself have positive Bell weight. The [finite-order proof](../science/finite_noisy_boundary.md#allocate-the-two-flags) bounds the selected Bell weight in the cross-flag sector as a concave function of the unselected Bell weight spent there. Increasing the probability of cross flags gives the best achievable selected Bell weight. It suffices to use the cross sectors and one both-unselected sector.
+
+This gives the finite criterion
+
+```math
+\sqrt{1+v(N-1)}\le d^2-1+\sqrt{d^2(1-v)(N-1)}.
+```
+
+At ideal visibility this reduces to the earlier boundary. For qubits at $`v=0.90`$, try $`N=87`$ and $`N=88`$. The inequality holds at 87 and fails at 88, locating the first count at which the uniform-controller channel's environment can no longer simulate the complete output. This requires 88 raw channel uses per invocation. Compare the 11,263 uses needed at $`v=0.81`$ using [the order-count formula](../science/finite_noisy_boundary.md#visibility-and-paid-order-counts).
 
 ### Return to the communication task
 
