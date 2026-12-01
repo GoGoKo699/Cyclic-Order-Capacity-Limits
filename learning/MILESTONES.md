@@ -374,19 +374,19 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Source pointers:** Wilde §§3.6, 4.3 for entanglement foundations; [unobserved dephasing, §4, sufficiency](../science/unobserved_dephasing.md#sufficiency-the-residual-is-separable-and-can-be-shared).
 
-### M27 — Transfer to every finite device and allowed preparation
+### M27 — Allocate the flags at finite visibility
 
 **Phase:** Narrative/innovation.
 
-**Central question:** How does a theorem about the limiting uniform channel constrain every finite device?
+**Central question:** What is the exact antidegradability boundary when both finite-order Choi blocks have positive Bell weight?
 
-**Understanding target:** Combine convexity of symmetric-extension feasibility with the exact affine identity. Explain the completely positive flag-conditioned controller map and its tensorization for arbitrary fixed joint preparations independent of the payload, with independent physical dephasing environments.
+**Understanding target:** Derive the cross-sector Bell tradeoff using the two Bell projectors. Use concavity to prove that the best allocation puts every selected flag into a cross sector. Construct the extension at the boundary and solve for the first order count outside it.
 
-**Dependencies and story role:** M09–M10, M16–M17, M24, M26. Transfer the limiting obstruction to the full noisy communication model.
+**Dependencies and story role:** M09–M11, M18–M21, M23–M26. Extend the ideal and limiting proofs to a sharp finite-order classification.
 
-**Conceptual connection:** Every finite $`N`$ is antidegradable below the visibility ceiling. Above it, closedness and convergence imply eventual non-antidegradability, not a positive-capacity theorem or a full finite-$`N`$ boundary.
+**Conceptual connection:** The Bell weight available in the unselected flag supplies a budget across both receivers. Optimizing how it is used reveals a square-root correction in visibility and a quadratic divergence in the required raw channel count.
 
-**Source pointers:** Wilde §§4.4, 13.5 for channels and antidegradability; [unobserved dephasing, §§5–6](../science/unobserved_dephasing.md#5-every-finite-number-of-orders-below-the-same-visibility).
+**Source pointers:** Wilde §§4.4, 13.5 for channels and antidegradability. [Finite-order boundary](../science/finite_noisy_boundary.md).
 
 ### M28 — Accurate qubit transmission with zero unassisted rate
 
@@ -408,7 +408,7 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Central question:** Which communication conclusions survive the most general coding allowed here?
 
-**Understanding target:** Apply the environmental simulation to arbitrary block encodings and joint receiver decoders, including the allowed controller correlations. Explain why standard private capacity gives Eve the complete complement, and why feedback-assisted or trusted-noise tasks require different statements.
+**Understanding target:** Use the flag-conditioned receiver map and its tensorization for fixed, input-independent preparations with independent physical noise. Then apply environmental simulation to arbitrary block encodings and joint receiver decoders. Explain why standard private capacity gives Eve the complete complement, and why feedback-assisted or trusted-noise tasks require different statements.
 
 **Dependencies and story role:** M06–M09, M12, M17, M21, M27–M28. Integrate both antidegradability results into their operational consequences.
 
@@ -422,7 +422,7 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Central question:** What has been established, how is it supported, and what remains outside the result?
 
-**Understanding target:** Connect the physical cyclic model, lossless flags, controller dominance, ideal boundary, and specified dephasing obstruction in one account. Identify inherited channel and Bell-geometry ingredients, distinguish analytic proofs from finite numerical checks, and preserve the unresolved capacity question above the antidegradable regimes.
+**Understanding target:** Connect the physical cyclic model, lossless flags, controller dominance, and the exact finite, ideal and limiting boundaries in one account. Identify inherited channel and Bell-geometry ingredients, distinguish analytic proofs from finite numerical checks, and preserve the unresolved capacity question above the antidegradable regimes.
 
 **Dependencies and story role:** M13–M29. Complete the local-to-global narrative by explaining the scientific consequence together with its assumptions and costs.
 
@@ -432,4 +432,4 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 ## Read the proofs directly
 
-The map points into four authoritative scientific pages: [the channel and controller model](../science/channel_model.md), [the exact ideal boundary](../science/ideal_boundary.md), [unobserved dephasing](../science/unobserved_dephasing.md), and [communication consequences and resources](../science/operational_consequences.md). The [anchor and bridge](ANCHOR_AND_BRIDGE.md) connects the selected source to these pages. The [repository entrypoint](../README.md) supplies the result overview and reproduction route.
+Read [the channel and controller model](../science/channel_model.md), [the exact ideal boundary](../science/ideal_boundary.md), [unobserved dephasing](../science/unobserved_dephasing.md), [the finite-order boundary](../science/finite_noisy_boundary.md), and [communication consequences and resources](../science/operational_consequences.md). The [anchor and bridge](ANCHOR_AND_BRIDGE.md) connects the selected source to these pages. The [repository entrypoint](../README.md) supplies the result overview and reproduction route.

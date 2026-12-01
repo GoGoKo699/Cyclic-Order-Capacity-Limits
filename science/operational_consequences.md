@@ -2,7 +2,7 @@
 
 The cyclic-order construction can produce an accurate accepted transmission from channels that individually erase their input completely. The operational question is whether the entire device supports an asymptotic communication rate when every invocation, including an unsuccessful outcome, is counted. The answer depends on the allowed assistance.
 
-The [channel model](channel_model.md) fixes the physical construction. The [ideal boundary](ideal_boundary.md) classifies its antidegradability exactly, and the [unobserved-dephasing theorem](unobserved_dephasing.md) gives an obstruction that persists for every number of cyclic orders. This page explains the capacities, comparisons and costs to which those results apply.
+The [channel model](channel_model.md) fixes the physical construction. The [finite-order theorem](finite_noisy_boundary.md) classifies antidegradability at each visibility under [unobserved controller dephasing](unobserved_dephasing.md). This page explains the capacities, comparisons and costs to which those results apply.
 
 ## 1. What zero capacity means
 
@@ -90,7 +90,16 @@ The complete device has $`Q=P=0`$ in every row. Entanglement fidelity tests pres
 
 The curves evaluate the exact formulas at integer order counts. The noise environment is unavailable to the receiver, and private capacity uses the full complementary environment. [Plot source](../verification/plot_example.py).
 
-The formal limiting channel has a fixed binary-flag output space and is approached in diamond norm. It is used to prove a statement about finite devices. It is not an implementable infinite-order operation with a finite cost. For $`v`$ above the stated ceiling, sufficiently large finite uniform-controller channels cease to be antidegradable, but this does not establish positive capacity.
+The [finite-order boundary](finite_noisy_boundary.md) tells how much raw channel use is needed to leave this region at higher visibility.
+
+| Qubit control visibility $`v`$ | First order count that escapes antidegradability |
+| --- | ---: |
+| 1.00 | 10 |
+| 0.90 | 88 |
+| 0.81 | 11,263 |
+| 0.80 | No finite count |
+
+Every order count below the one shown has zero unassisted quantum and private capacity. The first count outside the region marks the loss of the environment-simulation obstruction. Positive capacity there remains open.
 
 ## 4. Heralding and classical feedback
 
@@ -121,4 +130,4 @@ At fixed $`N`$, zero capacity per effective invocation is also zero per underlyi
 
 ## 6. Reproduce the finite examples
 
-The [verification guide](../verification/README.md) explains the independent Kraus enumeration, explicit extension checks, correlated-controller simulation and finite examples. The saved numerical report records the tested scope and tolerances. These checks support the analytical proofs and do not replace them or determine any capacity outside the proved regions.
+The [verification guide](../verification/README.md) explains the independent Kraus enumeration, explicit extension checks, correlated-controller simulation and finite-order boundary tests. The saved numerical reports record the tested scope and tolerances. These checks support the analytical proofs and do not replace them or determine any capacity outside the proved regions.

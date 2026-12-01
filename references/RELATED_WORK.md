@@ -77,6 +77,8 @@ The limiting channel has an intact quantum branch and a flagged noisy quantum br
 
 Here the limiting channel is antidegradable exactly when $`v\le d^2/(d^2+1)`$; convexity transfers this obstruction to every finite $`N`$. The conclusion assumes that the dephasing environment or random phase label is unavailable. A reduced-controller visibility alone is insufficient when a receiver has side information that can undo the phase randomization.
 
+For each finite $`N`$, the [complete noisy boundary](../science/finite_noisy_boundary.md) solves the flag allocation when the bad flag carries a nonzero Bell weight. Johnson and Viola's joinability region gives the available pair of normalized Bell weights inside one fixed cross-flag sector. The finite-order proof further optimizes the weight of that sector and exhibits a matching symmetric extension. The resulting excess-visibility law and raw order-count thresholds refer to the entire noisy channel. They are independent of the conditional-fidelity or two-way-assisted claims in the cyclic-switch literature.
+
 ## The 2025 preprint and 2026 cyclic-order experiment
 
 [Wang et al. (2026)](https://doi.org/10.1038/s42005-026-02698-1), preceded by [arXiv:2510.07127 (2025)](https://arxiv.org/abs/2510.07127), implement four cyclic orders of completely depolarizing qubit channels on a silicon photonic chip. Their selected controller outcome gives a reported state fidelity $`0.712\pm0.013`$, above $`2/3`$. This is evidence about the heralded output. It does not determine the unassisted capacity of the complete flagged channel.
@@ -96,6 +98,6 @@ The following public research records address adjacent questions. Links identify
 
 ## Scope of the conclusions
 
-The ideal threshold is an antidegradability boundary, not a positive-capacity threshold. Failure of antidegradability above it does not prove $`Q>0`$ or $`P>0`$. The visibility result does not classify the full finite-$`N`$ noisy boundary. The controller comparison concerns input-independent preparation and the stipulated noise placement. Arbitrary permutation families, target interleavings, correlated channel slots, a controller carrying the sender's message, an accessible noise record, and a quantum system bypassing the channels require separate models.
+The threshold classifies antidegradability of the full noisy uniform-controller channel for finite $`N`$. Positive unassisted capacities above it remain open. The controller comparison concerns input-independent preparation and the stipulated noise placement. Arbitrary permutation families, target interleavings, correlated channel slots, a controller carrying the sender's message, an accessible noise record, and a quantum system bypassing the channels require separate models.
 
 Complete bibliographic entries are in [REFERENCES.bib](REFERENCES.bib).

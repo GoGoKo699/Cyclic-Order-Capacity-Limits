@@ -18,6 +18,7 @@ This repository studies unassisted quantum and private communication through ind
 - science/channel_model.md: independent depolarizing slots, cyclic Kraus blocks, uniform-controller channel, full-input independence, receiver simulation and correlated controller preparations across disjoint devices.
 - science/ideal_boundary.md: normalized flagged Choi state, symmetric extension, exact uniform-controller antidegradability boundary, necessary witness and explicit sufficient construction.
 - science/unobserved_dephasing.md: actual inaccessible-record dephasing, the fixed-output limiting channel, its exact antidegradability ceiling, and the affine transfer to every finite order count.
+- science/finite_noisy_boundary.md: exact antidegradability at each order count and global dephasing visibility, Bell-weight allocation across flags, and the raw order count needed to escape the obstruction.
 - science/operational_consequences.md: zero quantum and standard private capacity, accepted fidelity conventions, numerical examples, assistance and resource accounting.
 
 ## Check attribution and calculations
@@ -26,8 +27,9 @@ This repository studies unassisted quantum and private communication through ind
 - references/REFERENCES.bib: bibliographic identities and pinned source references.
 - verification/README.md: commands, finite scope, tolerances and interpretation of the numerical checks.
 - verification/verify_results.py and verification/results.json: physical Kraus enumeration, extension certificates, controller simulation and exact-formula examples.
+- verification/verify_finite_noisy_boundary.py and verification/finite_noisy_results.json: rational threshold checks, explicit finite symmetric Choi extensions, and matrix witnesses.
 - verification/plot_example.py and figures/qubit_dephasing.svg: the accepted-fidelity/success example, evaluated from exact formulas at integer order counts.
 
 ## Keep the operational distinctions
 
-The ideal iff boundary is for the uniform controller; all allowed independent preparations inherit zero capacities inside it. Non-antidegradability above a boundary does not establish positive capacity. The noise theorem assumes a physical dephasing channel with an inaccessible record, rather than only a visibility inferred from the reduced controller. Controller preparation must factor from the entire encoded target/reference input. One effective invocation consumes N underlying channel uses. Quantum and private capacity are unassisted; private capacity gives the eavesdropper the full complementary environment. Heralded or two-way-assisted communication is a different operational task.
+The finite-order if-and-only-if boundary is for the uniform controller. All allowed independent preparations inherit zero capacities inside it. Non-antidegradability above a boundary does not establish positive capacity. The noise theorem assumes a physical dephasing channel with an inaccessible record, rather than only a visibility inferred from the reduced controller. Controller preparation must factor from the entire encoded target/reference input. One effective invocation consumes N underlying channel uses. Quantum and private capacity are unassisted; private capacity gives the eavesdropper the full complementary environment. Heralded or two-way-assisted communication is a different operational task.
